@@ -1,6 +1,6 @@
 <h1 align="center">Greetings 🤓</h1>
 
-<h3 align="center">Front-End</h3> 
+<h3 align="center">Front-End | Full Stack</h3> 
 <p align="Center">
  <a href="https://hesham-portfolio-two.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit%20Now-blue?style=for-the-badge" alt="Portfolio Badge"/></a>
 </p>
